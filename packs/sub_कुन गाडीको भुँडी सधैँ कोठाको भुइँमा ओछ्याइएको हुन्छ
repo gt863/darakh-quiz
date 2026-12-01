@@ -1,0 +1,30 @@
+{
+  "sub_cat_id": "कुन गाडीको भुँडी सधैँ कोठाको भुइँमा ओछ्याइएको हुन्छ?",
+  "data_version": 1796149333395,
+  "total_questions": 1,
+  "questions": [
+    {
+      "id": 3,
+      "qid": 1618939579,
+      "main_cat_id": "[MAIN_CAT_ID]",
+      "main_cat_name": "[SUB_CAT_ID]",
+      "sub_cat_id": "कुन गाडीको भुँडी सधैँ कोठाको भुइँमा ओछ्याइएको हुन्छ?",
+      "sub_cat_name": "कार्पेट",
+      "level": "ट्रकपेट",
+      "question": "बसपेट",
+      "options": [
+        "जिपपेट",
+        "1",
+        "कार र पेट जोड्दा 'कार्पेट' शब्द बन्छ।",
+        "Easy"
+      ],
+      "option_a": "जिपपेट",
+      "option_b": "1",
+      "option_c": "कार र पेट जोड्दा 'कार्पेट' शब्द बन्छ।",
+      "option_d": "Easy",
+      "answer_index": 0,
+      "explanation": "",
+      "is_pro": false
+    }
+  ]
+}
