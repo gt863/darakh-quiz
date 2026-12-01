@@ -1,0 +1,30 @@
+{
+  "sub_cat_id": "कुन रानी जहिले पनि ढोका ढकढक्याएर (नक गरेर) मात्र भित्र पस्छिन्?",
+  "data_version": 1796149333395,
+  "total_questions": 1,
+  "questions": [
+    {
+      "id": 2,
+      "qid": 185923851,
+      "main_cat_id": "[MAIN_CAT_ID]",
+      "main_cat_name": "[SUB_CAT_ID]",
+      "sub_cat_id": "कुन रानी जहिले पनि ढोका ढकढक्याएर (नक गरेर) मात्र भित्र पस्छिन्?",
+      "sub_cat_name": "महारानी",
+      "level": "राजकुमारी",
+      "question": "नोकरानी",
+      "options": [
+        "रानीमाया",
+        "3",
+        "नक (Knock) र रानी जोड्दा 'नोकरानी' सुनिन्छ।",
+        "Easy"
+      ],
+      "option_a": "रानीमाया",
+      "option_b": "3",
+      "option_c": "नक (Knock) र रानी जोड्दा 'नोकरानी' सुनिन्छ।",
+      "option_d": "Easy",
+      "answer_index": 0,
+      "explanation": "",
+      "is_pro": false
+    }
+  ]
+}
