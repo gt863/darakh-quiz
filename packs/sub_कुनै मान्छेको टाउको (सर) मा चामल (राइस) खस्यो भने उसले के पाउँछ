@@ -1,0 +1,30 @@
+{
+  "sub_cat_id": "कुनै मान्छेको टाउको (सर) मा चामल (राइस) खस्यो भने उसले के पाउँछ?",
+  "data_version": 1796149333395,
+  "total_questions": 1,
+  "questions": [
+    {
+      "id": 1,
+      "qid": 2502066416,
+      "main_cat_id": "[MAIN_CAT_ID]",
+      "main_cat_name": "[SUB_CAT_ID]",
+      "sub_cat_id": "कुनै मान्छेको टाउको (सर) मा चामल (राइस) खस्यो भने उसले के पाउँछ?",
+      "sub_cat_name": "चामल-भात",
+      "level": "सरप्राइज",
+      "question": "खिर",
+      "options": [
+        "पुलाउ",
+        "2",
+        "सर (टाउको) र राइस (चामल) जोड्दा 'सरप्राइज' बन्छ।",
+        "Easy"
+      ],
+      "option_a": "पुलाउ",
+      "option_b": "2",
+      "option_c": "सर (टाउको) र राइस (चामल) जोड्दा 'सरप्राइज' बन्छ।",
+      "option_d": "Easy",
+      "answer_index": 0,
+      "explanation": "",
+      "is_pro": false
+    }
+  ]
+}
