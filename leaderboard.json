@@ -1,16 +1,16 @@
 {
   "status": "success",
-  "updated_at": "2026-12-04T02:16:20.724Z",
+  "updated_at": "2026-12-04T03:16:26.362Z",
   "total_users": 4,
   "users": [
     {
       "user_key": "d61f27e263d9c284",
       "name": "Jitendra Bahadur",
       "photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKTY64__7rRHlfN73yGuTgp6eP-zWgZGg2_S9RQ-9HT2FS6egs=s96-c",
-      "coins": 214,
+      "coins": 226,
       "is_pro": false,
       "total_score": 330,
-      "last_active": "2026-12-03T03:09:09.696Z",
+      "last_active": "2026-12-04T03:01:56.749Z",
       "status": "🟢 Active"
     },
     {
