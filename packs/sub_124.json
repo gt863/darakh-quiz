@@ -1,12 +1,12 @@
 {
   "sub_cat_id": "124",
-  "data_version": 1796149333395,
+  "data_version": 1796524867972,
   "total_questions": 200,
   "questions": [
     {
       "id": 1,
       "qid": 1525366160,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -29,7 +29,7 @@
     {
       "id": 2,
       "qid": 34778952,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -52,7 +52,7 @@
     {
       "id": 3,
       "qid": 4055384239,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -75,7 +75,7 @@
     {
       "id": 4,
       "qid": 4017696732,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -98,7 +98,7 @@
     {
       "id": 5,
       "qid": 2249986843,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -121,7 +121,7 @@
     {
       "id": 6,
       "qid": 2281024644,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -144,7 +144,7 @@
     {
       "id": 7,
       "qid": 42068146,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -167,7 +167,7 @@
     {
       "id": 8,
       "qid": 1803059105,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -190,7 +190,7 @@
     {
       "id": 9,
       "qid": 818994396,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -213,7 +213,7 @@
     {
       "id": 10,
       "qid": 4040239416,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -236,7 +236,7 @@
     {
       "id": 11,
       "qid": 1309231186,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -259,7 +259,7 @@
     {
       "id": 12,
       "qid": 3683281443,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -282,7 +282,7 @@
     {
       "id": 13,
       "qid": 2114151271,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -305,7 +305,7 @@
     {
       "id": 14,
       "qid": 2133465921,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -328,7 +328,7 @@
     {
       "id": 15,
       "qid": 3445339390,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -351,7 +351,7 @@
     {
       "id": 16,
       "qid": 3927462195,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -374,7 +374,7 @@
     {
       "id": 17,
       "qid": 3438867795,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -397,7 +397,7 @@
     {
       "id": 18,
       "qid": 1037590833,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -420,7 +420,7 @@
     {
       "id": 19,
       "qid": 344521563,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -443,7 +443,7 @@
     {
       "id": 20,
       "qid": 410458788,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -466,7 +466,7 @@
     {
       "id": 21,
       "qid": 3394355218,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -489,7 +489,7 @@
     {
       "id": 22,
       "qid": 2520419890,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -512,7 +512,7 @@
     {
       "id": 23,
       "qid": 1332937748,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -535,7 +535,7 @@
     {
       "id": 24,
       "qid": 3463642862,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -558,7 +558,7 @@
     {
       "id": 25,
       "qid": 721580913,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -581,7 +581,7 @@
     {
       "id": 26,
       "qid": 2827623661,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -604,7 +604,7 @@
     {
       "id": 27,
       "qid": 3982200960,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -627,7 +627,7 @@
     {
       "id": 28,
       "qid": 3601687771,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -650,7 +650,7 @@
     {
       "id": 29,
       "qid": 3102319420,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -673,7 +673,7 @@
     {
       "id": 30,
       "qid": 40132926,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -696,7 +696,7 @@
     {
       "id": 31,
       "qid": 1829054013,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -719,7 +719,7 @@
     {
       "id": 32,
       "qid": 538183115,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -742,7 +742,7 @@
     {
       "id": 33,
       "qid": 3985389077,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -765,7 +765,7 @@
     {
       "id": 34,
       "qid": 1536391825,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -788,7 +788,7 @@
     {
       "id": 35,
       "qid": 1024309404,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -811,7 +811,7 @@
     {
       "id": 36,
       "qid": 1582234857,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -834,7 +834,7 @@
     {
       "id": 37,
       "qid": 738397068,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -857,7 +857,7 @@
     {
       "id": 38,
       "qid": 2244546068,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -880,7 +880,7 @@
     {
       "id": 39,
       "qid": 593932558,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -903,7 +903,7 @@
     {
       "id": 40,
       "qid": 640211394,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -926,7 +926,7 @@
     {
       "id": 41,
       "qid": 2992423356,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -949,7 +949,7 @@
     {
       "id": 42,
       "qid": 543598046,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -972,7 +972,7 @@
     {
       "id": 43,
       "qid": 342436677,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -995,7 +995,7 @@
     {
       "id": 44,
       "qid": 1853273099,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -1018,7 +1018,7 @@
     {
       "id": 45,
       "qid": 3602628247,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -1041,7 +1041,7 @@
     {
       "id": 46,
       "qid": 1975147143,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -1064,7 +1064,7 @@
     {
       "id": 47,
       "qid": 3411524533,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -1087,7 +1087,7 @@
     {
       "id": 48,
       "qid": 4091790884,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -1110,7 +1110,7 @@
     {
       "id": 49,
       "qid": 990090807,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -1133,7 +1133,7 @@
     {
       "id": 50,
       "qid": 2610161864,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -1156,7 +1156,7 @@
     {
       "id": 51,
       "qid": 2844631632,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -1179,7 +1179,7 @@
     {
       "id": 52,
       "qid": 1355234333,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -1202,7 +1202,7 @@
     {
       "id": 53,
       "qid": 3145390387,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -1225,7 +1225,7 @@
     {
       "id": 54,
       "qid": 2985539522,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -1248,7 +1248,7 @@
     {
       "id": 55,
       "qid": 3586715457,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -1271,7 +1271,7 @@
     {
       "id": 56,
       "qid": 140413356,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -1294,7 +1294,7 @@
     {
       "id": 57,
       "qid": 666806276,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -1317,7 +1317,7 @@
     {
       "id": 58,
       "qid": 3510662234,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -1340,7 +1340,7 @@
     {
       "id": 59,
       "qid": 2792116233,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -1363,7 +1363,7 @@
     {
       "id": 60,
       "qid": 2048416105,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -1386,7 +1386,7 @@
     {
       "id": 61,
       "qid": 237525852,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -1409,7 +1409,7 @@
     {
       "id": 62,
       "qid": 37388629,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -1432,7 +1432,7 @@
     {
       "id": 63,
       "qid": 3155961594,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -1455,7 +1455,7 @@
     {
       "id": 64,
       "qid": 504781811,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -1478,7 +1478,7 @@
     {
       "id": 65,
       "qid": 3250185552,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -1501,7 +1501,7 @@
     {
       "id": 66,
       "qid": 514256115,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -1524,7 +1524,7 @@
     {
       "id": 67,
       "qid": 570704174,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -1547,7 +1547,7 @@
     {
       "id": 68,
       "qid": 3770164540,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -1570,7 +1570,7 @@
     {
       "id": 69,
       "qid": 2650413032,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -1593,7 +1593,7 @@
     {
       "id": 70,
       "qid": 1755839008,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -1616,7 +1616,7 @@
     {
       "id": 71,
       "qid": 3178058956,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -1639,7 +1639,7 @@
     {
       "id": 72,
       "qid": 2928976290,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -1662,7 +1662,7 @@
     {
       "id": 73,
       "qid": 2084404322,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -1685,7 +1685,7 @@
     {
       "id": 74,
       "qid": 1953686090,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -1708,7 +1708,7 @@
     {
       "id": 75,
       "qid": 1409881340,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -1731,7 +1731,7 @@
     {
       "id": 76,
       "qid": 963806053,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -1754,7 +1754,7 @@
     {
       "id": 77,
       "qid": 3483814671,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -1777,7 +1777,7 @@
     {
       "id": 78,
       "qid": 699399881,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -1800,7 +1800,7 @@
     {
       "id": 79,
       "qid": 2039743551,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -1823,7 +1823,7 @@
     {
       "id": 80,
       "qid": 1891630991,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -1846,7 +1846,7 @@
     {
       "id": 81,
       "qid": 4078839708,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -1869,7 +1869,7 @@
     {
       "id": 82,
       "qid": 530542369,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -1892,7 +1892,7 @@
     {
       "id": 83,
       "qid": 412144371,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -1915,7 +1915,7 @@
     {
       "id": 84,
       "qid": 258828840,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -1938,7 +1938,7 @@
     {
       "id": 85,
       "qid": 116562903,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -1961,7 +1961,7 @@
     {
       "id": 86,
       "qid": 2576590369,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -1984,7 +1984,7 @@
     {
       "id": 87,
       "qid": 1120036565,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -2007,7 +2007,7 @@
     {
       "id": 88,
       "qid": 436117537,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -2030,7 +2030,7 @@
     {
       "id": 89,
       "qid": 1215717466,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -2053,7 +2053,7 @@
     {
       "id": 90,
       "qid": 62410303,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -2076,7 +2076,7 @@
     {
       "id": 91,
       "qid": 609578346,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -2099,7 +2099,7 @@
     {
       "id": 92,
       "qid": 2977886050,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -2122,7 +2122,7 @@
     {
       "id": 93,
       "qid": 2023962203,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -2145,7 +2145,7 @@
     {
       "id": 94,
       "qid": 676390623,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -2168,7 +2168,7 @@
     {
       "id": 95,
       "qid": 1805202086,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -2191,7 +2191,7 @@
     {
       "id": 96,
       "qid": 3777055120,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -2214,7 +2214,7 @@
     {
       "id": 97,
       "qid": 1465036394,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -2237,7 +2237,7 @@
     {
       "id": 98,
       "qid": 4117275112,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -2260,7 +2260,7 @@
     {
       "id": 99,
       "qid": 4143556378,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -2283,7 +2283,7 @@
     {
       "id": 100,
       "qid": 1871641459,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -2306,7 +2306,7 @@
     {
       "id": 101,
       "qid": 2326612005,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -2329,7 +2329,7 @@
     {
       "id": 102,
       "qid": 3463626459,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -2352,7 +2352,7 @@
     {
       "id": 103,
       "qid": 346229429,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -2375,7 +2375,7 @@
     {
       "id": 104,
       "qid": 2014579345,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -2398,7 +2398,7 @@
     {
       "id": 105,
       "qid": 2676744030,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -2421,7 +2421,7 @@
     {
       "id": 106,
       "qid": 858453640,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -2444,7 +2444,7 @@
     {
       "id": 107,
       "qid": 2623480555,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -2467,7 +2467,7 @@
     {
       "id": 108,
       "qid": 204891021,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -2490,7 +2490,7 @@
     {
       "id": 109,
       "qid": 4226130277,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -2513,7 +2513,7 @@
     {
       "id": 110,
       "qid": 1734509262,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -2536,7 +2536,7 @@
     {
       "id": 111,
       "qid": 1862300407,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -2559,7 +2559,7 @@
     {
       "id": 112,
       "qid": 1601449032,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -2582,7 +2582,7 @@
     {
       "id": 113,
       "qid": 3332860745,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -2605,7 +2605,7 @@
     {
       "id": 114,
       "qid": 1591039015,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -2628,7 +2628,7 @@
     {
       "id": 115,
       "qid": 2516836531,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -2651,7 +2651,7 @@
     {
       "id": 116,
       "qid": 837468754,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -2674,7 +2674,7 @@
     {
       "id": 117,
       "qid": 1483295698,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -2697,7 +2697,7 @@
     {
       "id": 118,
       "qid": 4199817273,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -2720,7 +2720,7 @@
     {
       "id": 119,
       "qid": 420904002,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -2743,7 +2743,7 @@
     {
       "id": 120,
       "qid": 1238281368,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -2766,7 +2766,7 @@
     {
       "id": 121,
       "qid": 2069116715,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -2789,7 +2789,7 @@
     {
       "id": 122,
       "qid": 3719146922,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -2812,7 +2812,7 @@
     {
       "id": 123,
       "qid": 355193725,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -2835,7 +2835,7 @@
     {
       "id": 124,
       "qid": 768365448,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -2858,7 +2858,7 @@
     {
       "id": 125,
       "qid": 2264854432,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -2881,7 +2881,7 @@
     {
       "id": 126,
       "qid": 2876820780,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -2904,7 +2904,7 @@
     {
       "id": 127,
       "qid": 1021293292,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -2927,7 +2927,7 @@
     {
       "id": 128,
       "qid": 3029050523,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -2950,7 +2950,7 @@
     {
       "id": 129,
       "qid": 3515150162,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -2973,7 +2973,7 @@
     {
       "id": 130,
       "qid": 1454047817,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -2996,7 +2996,7 @@
     {
       "id": 131,
       "qid": 4056881925,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -3019,7 +3019,7 @@
     {
       "id": 132,
       "qid": 3955252795,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -3042,7 +3042,7 @@
     {
       "id": 133,
       "qid": 2050815336,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -3065,7 +3065,7 @@
     {
       "id": 134,
       "qid": 2418253953,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -3088,7 +3088,7 @@
     {
       "id": 135,
       "qid": 1570705000,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -3111,7 +3111,7 @@
     {
       "id": 136,
       "qid": 792810066,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -3134,7 +3134,7 @@
     {
       "id": 137,
       "qid": 2211997188,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -3157,7 +3157,7 @@
     {
       "id": 138,
       "qid": 1555172976,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -3180,7 +3180,7 @@
     {
       "id": 139,
       "qid": 3630413774,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -3203,7 +3203,7 @@
     {
       "id": 140,
       "qid": 930349087,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -3226,7 +3226,7 @@
     {
       "id": 141,
       "qid": 825795543,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -3249,7 +3249,7 @@
     {
       "id": 142,
       "qid": 4277857746,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -3272,7 +3272,7 @@
     {
       "id": 143,
       "qid": 748040345,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -3295,7 +3295,7 @@
     {
       "id": 144,
       "qid": 1352802822,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -3318,7 +3318,7 @@
     {
       "id": 145,
       "qid": 2722599530,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -3341,7 +3341,7 @@
     {
       "id": 146,
       "qid": 829552618,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -3364,7 +3364,7 @@
     {
       "id": 147,
       "qid": 1237538475,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -3387,7 +3387,7 @@
     {
       "id": 148,
       "qid": 1322321031,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -3410,7 +3410,7 @@
     {
       "id": 149,
       "qid": 1254341854,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -3433,7 +3433,7 @@
     {
       "id": 150,
       "qid": 3219837669,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -3456,7 +3456,7 @@
     {
       "id": 151,
       "qid": 3678467944,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -3479,7 +3479,7 @@
     {
       "id": 152,
       "qid": 3805707750,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -3502,7 +3502,7 @@
     {
       "id": 153,
       "qid": 2787973074,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -3525,7 +3525,7 @@
     {
       "id": 154,
       "qid": 260536729,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -3548,7 +3548,7 @@
     {
       "id": 155,
       "qid": 3218764751,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -3571,7 +3571,7 @@
     {
       "id": 156,
       "qid": 2943175811,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -3594,7 +3594,7 @@
     {
       "id": 157,
       "qid": 422857209,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -3617,7 +3617,7 @@
     {
       "id": 158,
       "qid": 2461876452,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -3640,7 +3640,7 @@
     {
       "id": 159,
       "qid": 1178444005,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -3663,7 +3663,7 @@
     {
       "id": 160,
       "qid": 634766775,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -3686,7 +3686,7 @@
     {
       "id": 161,
       "qid": 3880233282,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -3709,7 +3709,7 @@
     {
       "id": 162,
       "qid": 1577578747,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -3732,7 +3732,7 @@
     {
       "id": 163,
       "qid": 1877431686,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -3755,7 +3755,7 @@
     {
       "id": 164,
       "qid": 702256148,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -3778,7 +3778,7 @@
     {
       "id": 165,
       "qid": 3962335124,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -3801,7 +3801,7 @@
     {
       "id": 166,
       "qid": 63082059,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -3824,7 +3824,7 @@
     {
       "id": 167,
       "qid": 2107203402,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -3847,7 +3847,7 @@
     {
       "id": 168,
       "qid": 1231585066,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -3870,7 +3870,7 @@
     {
       "id": 169,
       "qid": 1254728908,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -3893,7 +3893,7 @@
     {
       "id": 170,
       "qid": 2868253624,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -3916,7 +3916,7 @@
     {
       "id": 171,
       "qid": 1343617638,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -3939,7 +3939,7 @@
     {
       "id": 172,
       "qid": 947883790,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -3962,7 +3962,7 @@
     {
       "id": 173,
       "qid": 2130669665,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -3985,7 +3985,7 @@
     {
       "id": 174,
       "qid": 1738916894,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -4008,7 +4008,7 @@
     {
       "id": 175,
       "qid": 277907137,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -4031,7 +4031,7 @@
     {
       "id": 176,
       "qid": 4250038506,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -4054,7 +4054,7 @@
     {
       "id": 177,
       "qid": 608224131,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -4077,7 +4077,7 @@
     {
       "id": 178,
       "qid": 835901280,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -4100,7 +4100,7 @@
     {
       "id": 179,
       "qid": 598598120,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -4123,7 +4123,7 @@
     {
       "id": 180,
       "qid": 4105536861,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -4146,7 +4146,7 @@
     {
       "id": 181,
       "qid": 3602899946,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -4169,7 +4169,7 @@
     {
       "id": 182,
       "qid": 3572404991,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -4192,7 +4192,7 @@
     {
       "id": 183,
       "qid": 1411616911,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -4215,7 +4215,7 @@
     {
       "id": 184,
       "qid": 2600924381,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -4238,7 +4238,7 @@
     {
       "id": 185,
       "qid": 576672598,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -4261,7 +4261,7 @@
     {
       "id": 186,
       "qid": 2507695067,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -4284,7 +4284,7 @@
     {
       "id": 187,
       "qid": 4036607700,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -4307,7 +4307,7 @@
     {
       "id": 188,
       "qid": 2643225866,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -4330,7 +4330,7 @@
     {
       "id": 189,
       "qid": 3548668082,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -4353,7 +4353,7 @@
     {
       "id": 190,
       "qid": 699643225,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -4376,7 +4376,7 @@
     {
       "id": 191,
       "qid": 2141461943,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -4399,7 +4399,7 @@
     {
       "id": 192,
       "qid": 3371928170,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -4422,7 +4422,7 @@
     {
       "id": 193,
       "qid": 3390921947,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -4445,7 +4445,7 @@
     {
       "id": 194,
       "qid": 19474534,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -4468,7 +4468,7 @@
     {
       "id": 195,
       "qid": 3872030098,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -4491,7 +4491,7 @@
     {
       "id": 196,
       "qid": 3779248470,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -4514,7 +4514,7 @@
     {
       "id": 197,
       "qid": 2224202570,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -4537,7 +4537,7 @@
     {
       "id": 198,
       "qid": 1692474321,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -4560,7 +4560,7 @@
     {
       "id": 199,
       "qid": 2109644931,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
@@ -4583,7 +4583,7 @@
     {
       "id": 200,
       "qid": 420839308,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "124",
       "sub_cat_name": "Economics",
