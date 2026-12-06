@@ -1,0 +1,30 @@
+{
+  "sub_cat_id": "कुन तरकारी खाँदा सबैभन्दा धेरै 'दम' (तागत) आउँछ जस्तो सुनिन्छ?",
+  "data_version": 1796524867972,
+  "total_questions": 1,
+  "questions": [
+    {
+      "id": 7,
+      "qid": 2223258141,
+      "main_cat_id": "[MAIN_CAT_ID]",
+      "main_cat_name": "[SUB_CAT_ID]",
+      "sub_cat_id": "कुन तरकारी खाँदा सबैभन्दा धेरै 'दम' (तागत) आउँछ जस्तो सुनिन्छ?",
+      "sub_cat_name": "साग",
+      "level": "काउली",
+      "question": "आलुदम",
+      "options": [
+        "भन्टा",
+        "3",
+        "यसको नाममै 'दम' जोडिएको छ— आलुदम!",
+        "Easy"
+      ],
+      "option_a": "भन्टा",
+      "option_b": "3",
+      "option_c": "यसको नाममै 'दम' जोडिएको छ— आलुदम!",
+      "option_d": "Easy",
+      "answer_index": 0,
+      "explanation": "",
+      "is_pro": false
+    }
+  ]
+}
