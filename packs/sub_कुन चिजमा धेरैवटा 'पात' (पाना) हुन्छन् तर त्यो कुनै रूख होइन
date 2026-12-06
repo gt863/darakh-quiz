@@ -1,0 +1,30 @@
+{
+  "sub_cat_id": "कुन चिजमा धेरैवटा 'पात' (पाना) हुन्छन् तर त्यो कुनै रूख होइन?",
+  "data_version": 1796524867972,
+  "total_questions": 1,
+  "questions": [
+    {
+      "id": 112,
+      "qid": 3404371123,
+      "main_cat_id": "[MAIN_CAT_ID]",
+      "main_cat_name": "[SUB_CAT_ID]",
+      "sub_cat_id": "कुन चिजमा धेरैवटा 'पात' (पाना) हुन्छन् तर त्यो कुनै रूख होइन?",
+      "sub_cat_name": "बगैँचा",
+      "level": "फूल",
+      "question": "कपडा",
+      "options": [
+        "किताब",
+        "4",
+        "किताबमा धेरैवटा पाना (पत्ता) हुन्छन् तर यो रूख होइन।",
+        "Medium"
+      ],
+      "option_a": "किताब",
+      "option_b": "4",
+      "option_c": "किताबमा धेरैवटा पाना (पत्ता) हुन्छन् तर यो रूख होइन।",
+      "option_d": "Medium",
+      "answer_index": 0,
+      "explanation": "",
+      "is_pro": false
+    }
+  ]
+}
