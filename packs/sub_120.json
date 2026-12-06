@@ -1,12 +1,12 @@
 {
   "sub_cat_id": "120",
-  "data_version": 1796149333395,
+  "data_version": 1796524867972,
   "total_questions": 200,
   "questions": [
     {
       "id": 1,
       "qid": 1817944753,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -29,7 +29,7 @@
     {
       "id": 2,
       "qid": 322181688,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -52,7 +52,7 @@
     {
       "id": 3,
       "qid": 683316361,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -75,7 +75,7 @@
     {
       "id": 4,
       "qid": 3118230219,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -98,7 +98,7 @@
     {
       "id": 5,
       "qid": 4030994459,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -121,7 +121,7 @@
     {
       "id": 6,
       "qid": 2063621943,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -144,7 +144,7 @@
     {
       "id": 7,
       "qid": 3518262417,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -167,7 +167,7 @@
     {
       "id": 8,
       "qid": 570465197,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -190,7 +190,7 @@
     {
       "id": 9,
       "qid": 745978756,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -213,7 +213,7 @@
     {
       "id": 10,
       "qid": 1394483412,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -236,7 +236,7 @@
     {
       "id": 11,
       "qid": 1571324321,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -259,7 +259,7 @@
     {
       "id": 12,
       "qid": 3258702565,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -282,7 +282,7 @@
     {
       "id": 13,
       "qid": 885110152,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -305,7 +305,7 @@
     {
       "id": 14,
       "qid": 1768407114,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -328,7 +328,7 @@
     {
       "id": 15,
       "qid": 3670153211,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -351,7 +351,7 @@
     {
       "id": 16,
       "qid": 2936710648,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -374,7 +374,7 @@
     {
       "id": 17,
       "qid": 419686481,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -397,7 +397,7 @@
     {
       "id": 18,
       "qid": 2476760077,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -420,7 +420,7 @@
     {
       "id": 19,
       "qid": 1607093206,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -443,7 +443,7 @@
     {
       "id": 20,
       "qid": 462413280,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -466,7 +466,7 @@
     {
       "id": 21,
       "qid": 2772160333,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -489,7 +489,7 @@
     {
       "id": 22,
       "qid": 3185491718,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -512,7 +512,7 @@
     {
       "id": 23,
       "qid": 2820068653,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -535,7 +535,7 @@
     {
       "id": 24,
       "qid": 1495760107,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -558,7 +558,7 @@
     {
       "id": 25,
       "qid": 2371672358,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -581,7 +581,7 @@
     {
       "id": 26,
       "qid": 154733414,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -604,7 +604,7 @@
     {
       "id": 27,
       "qid": 3326598396,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -627,7 +627,7 @@
     {
       "id": 28,
       "qid": 2928401967,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -650,7 +650,7 @@
     {
       "id": 29,
       "qid": 1551903793,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -673,7 +673,7 @@
     {
       "id": 30,
       "qid": 3756010627,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -696,7 +696,7 @@
     {
       "id": 31,
       "qid": 3768590023,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -719,7 +719,7 @@
     {
       "id": 32,
       "qid": 3829041902,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -742,7 +742,7 @@
     {
       "id": 33,
       "qid": 599461657,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -765,7 +765,7 @@
     {
       "id": 34,
       "qid": 2690332442,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -788,7 +788,7 @@
     {
       "id": 35,
       "qid": 3608410395,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -811,7 +811,7 @@
     {
       "id": 36,
       "qid": 2874903962,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -834,7 +834,7 @@
     {
       "id": 37,
       "qid": 3888857184,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -857,7 +857,7 @@
     {
       "id": 38,
       "qid": 3659388354,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -880,7 +880,7 @@
     {
       "id": 39,
       "qid": 1754062543,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -903,7 +903,7 @@
     {
       "id": 40,
       "qid": 391098317,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -926,7 +926,7 @@
     {
       "id": 41,
       "qid": 3272251501,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -949,7 +949,7 @@
     {
       "id": 42,
       "qid": 1327403493,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -972,7 +972,7 @@
     {
       "id": 43,
       "qid": 3350046438,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -995,7 +995,7 @@
     {
       "id": 44,
       "qid": 2441480028,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -1018,7 +1018,7 @@
     {
       "id": 45,
       "qid": 2341794712,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -1041,7 +1041,7 @@
     {
       "id": 46,
       "qid": 1888677165,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -1064,7 +1064,7 @@
     {
       "id": 47,
       "qid": 672994327,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -1087,7 +1087,7 @@
     {
       "id": 48,
       "qid": 4173013661,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -1110,7 +1110,7 @@
     {
       "id": 49,
       "qid": 2845831190,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -1133,7 +1133,7 @@
     {
       "id": 50,
       "qid": 2803670799,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -1156,7 +1156,7 @@
     {
       "id": 51,
       "qid": 3681356763,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -1179,7 +1179,7 @@
     {
       "id": 52,
       "qid": 1492645741,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -1202,7 +1202,7 @@
     {
       "id": 53,
       "qid": 1908545238,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -1225,7 +1225,7 @@
     {
       "id": 54,
       "qid": 1525695409,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -1248,7 +1248,7 @@
     {
       "id": 55,
       "qid": 335580125,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -1271,7 +1271,7 @@
     {
       "id": 56,
       "qid": 2823345113,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -1294,7 +1294,7 @@
     {
       "id": 57,
       "qid": 1768827835,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -1317,7 +1317,7 @@
     {
       "id": 58,
       "qid": 3741857952,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -1340,7 +1340,7 @@
     {
       "id": 59,
       "qid": 2581106570,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -1363,7 +1363,7 @@
     {
       "id": 60,
       "qid": 3498409395,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -1386,7 +1386,7 @@
     {
       "id": 61,
       "qid": 1812755440,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -1409,7 +1409,7 @@
     {
       "id": 62,
       "qid": 1834550252,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -1432,7 +1432,7 @@
     {
       "id": 63,
       "qid": 275521103,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -1455,7 +1455,7 @@
     {
       "id": 64,
       "qid": 1416818969,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -1478,7 +1478,7 @@
     {
       "id": 65,
       "qid": 3865194553,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -1501,7 +1501,7 @@
     {
       "id": 66,
       "qid": 4248347648,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -1524,7 +1524,7 @@
     {
       "id": 67,
       "qid": 2409651209,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -1547,7 +1547,7 @@
     {
       "id": 68,
       "qid": 2373937095,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -1570,7 +1570,7 @@
     {
       "id": 69,
       "qid": 1741696357,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -1593,7 +1593,7 @@
     {
       "id": 70,
       "qid": 2983429224,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -1616,7 +1616,7 @@
     {
       "id": 71,
       "qid": 256343052,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -1639,7 +1639,7 @@
     {
       "id": 72,
       "qid": 3063975286,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -1662,7 +1662,7 @@
     {
       "id": 73,
       "qid": 1247052030,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -1685,7 +1685,7 @@
     {
       "id": 74,
       "qid": 316673989,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -1708,7 +1708,7 @@
     {
       "id": 75,
       "qid": 1977039818,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -1731,7 +1731,7 @@
     {
       "id": 76,
       "qid": 82517717,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -1754,7 +1754,7 @@
     {
       "id": 77,
       "qid": 2409542966,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -1777,7 +1777,7 @@
     {
       "id": 78,
       "qid": 254191635,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -1800,7 +1800,7 @@
     {
       "id": 79,
       "qid": 1407199068,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -1823,7 +1823,7 @@
     {
       "id": 80,
       "qid": 3008358088,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -1846,7 +1846,7 @@
     {
       "id": 81,
       "qid": 3404758206,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -1869,7 +1869,7 @@
     {
       "id": 82,
       "qid": 2563630684,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -1892,7 +1892,7 @@
     {
       "id": 83,
       "qid": 3086687213,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -1915,7 +1915,7 @@
     {
       "id": 84,
       "qid": 4099348470,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -1938,7 +1938,7 @@
     {
       "id": 85,
       "qid": 2752949738,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -1961,7 +1961,7 @@
     {
       "id": 86,
       "qid": 1216465726,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -1984,7 +1984,7 @@
     {
       "id": 87,
       "qid": 4225181212,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -2007,7 +2007,7 @@
     {
       "id": 88,
       "qid": 1409908771,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -2030,7 +2030,7 @@
     {
       "id": 89,
       "qid": 1896491313,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -2053,7 +2053,7 @@
     {
       "id": 90,
       "qid": 2287450191,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -2076,7 +2076,7 @@
     {
       "id": 91,
       "qid": 3572640675,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -2099,7 +2099,7 @@
     {
       "id": 92,
       "qid": 739966368,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -2122,7 +2122,7 @@
     {
       "id": 93,
       "qid": 2393067177,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -2145,7 +2145,7 @@
     {
       "id": 94,
       "qid": 2920620167,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -2168,7 +2168,7 @@
     {
       "id": 95,
       "qid": 3857245912,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -2191,7 +2191,7 @@
     {
       "id": 96,
       "qid": 388911027,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -2214,7 +2214,7 @@
     {
       "id": 97,
       "qid": 400448593,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -2237,7 +2237,7 @@
     {
       "id": 98,
       "qid": 1196663901,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -2260,7 +2260,7 @@
     {
       "id": 99,
       "qid": 2684174690,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -2283,7 +2283,7 @@
     {
       "id": 100,
       "qid": 4083026830,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -2306,7 +2306,7 @@
     {
       "id": 101,
       "qid": 2649682181,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -2329,7 +2329,7 @@
     {
       "id": 102,
       "qid": 2801964180,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -2352,7 +2352,7 @@
     {
       "id": 103,
       "qid": 3451515006,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -2375,7 +2375,7 @@
     {
       "id": 104,
       "qid": 3930249350,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -2398,7 +2398,7 @@
     {
       "id": 105,
       "qid": 3740954159,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -2421,7 +2421,7 @@
     {
       "id": 106,
       "qid": 362549706,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -2444,7 +2444,7 @@
     {
       "id": 107,
       "qid": 1032954454,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -2467,7 +2467,7 @@
     {
       "id": 108,
       "qid": 1602511511,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -2490,7 +2490,7 @@
     {
       "id": 109,
       "qid": 2979775620,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -2513,7 +2513,7 @@
     {
       "id": 110,
       "qid": 1698944547,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -2536,7 +2536,7 @@
     {
       "id": 111,
       "qid": 3567055706,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -2559,7 +2559,7 @@
     {
       "id": 112,
       "qid": 1950629951,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -2582,7 +2582,7 @@
     {
       "id": 113,
       "qid": 2126900472,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -2605,7 +2605,7 @@
     {
       "id": 114,
       "qid": 2725227090,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -2628,7 +2628,7 @@
     {
       "id": 115,
       "qid": 518735431,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -2651,7 +2651,7 @@
     {
       "id": 116,
       "qid": 2098654330,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -2674,7 +2674,7 @@
     {
       "id": 117,
       "qid": 3121026495,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -2697,7 +2697,7 @@
     {
       "id": 118,
       "qid": 1644654158,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -2720,7 +2720,7 @@
     {
       "id": 119,
       "qid": 3692081898,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -2743,7 +2743,7 @@
     {
       "id": 120,
       "qid": 512160402,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -2766,7 +2766,7 @@
     {
       "id": 121,
       "qid": 2445730361,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -2789,7 +2789,7 @@
     {
       "id": 122,
       "qid": 3455955815,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -2812,7 +2812,7 @@
     {
       "id": 123,
       "qid": 1290676259,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -2835,7 +2835,7 @@
     {
       "id": 124,
       "qid": 1142355532,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -2858,7 +2858,7 @@
     {
       "id": 125,
       "qid": 3549012309,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -2881,7 +2881,7 @@
     {
       "id": 126,
       "qid": 3173033831,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -2904,7 +2904,7 @@
     {
       "id": 127,
       "qid": 3590933856,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -2927,7 +2927,7 @@
     {
       "id": 128,
       "qid": 1988598462,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -2950,7 +2950,7 @@
     {
       "id": 129,
       "qid": 18930427,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -2973,7 +2973,7 @@
     {
       "id": 130,
       "qid": 2257411324,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -2996,7 +2996,7 @@
     {
       "id": 131,
       "qid": 2862841639,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -3019,7 +3019,7 @@
     {
       "id": 132,
       "qid": 709758245,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -3042,7 +3042,7 @@
     {
       "id": 133,
       "qid": 1517793526,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -3065,7 +3065,7 @@
     {
       "id": 134,
       "qid": 3247913821,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -3088,7 +3088,7 @@
     {
       "id": 135,
       "qid": 2496538500,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -3111,7 +3111,7 @@
     {
       "id": 136,
       "qid": 935271222,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -3134,7 +3134,7 @@
     {
       "id": 137,
       "qid": 3249559113,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -3157,7 +3157,7 @@
     {
       "id": 138,
       "qid": 175359801,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -3180,7 +3180,7 @@
     {
       "id": 139,
       "qid": 386156830,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -3203,7 +3203,7 @@
     {
       "id": 140,
       "qid": 941685078,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -3226,7 +3226,7 @@
     {
       "id": 141,
       "qid": 453265868,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -3249,7 +3249,7 @@
     {
       "id": 142,
       "qid": 3663003567,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -3272,7 +3272,7 @@
     {
       "id": 143,
       "qid": 2391749238,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -3295,7 +3295,7 @@
     {
       "id": 144,
       "qid": 3426294366,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -3318,7 +3318,7 @@
     {
       "id": 145,
       "qid": 2908180837,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -3341,7 +3341,7 @@
     {
       "id": 146,
       "qid": 1281359539,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -3364,7 +3364,7 @@
     {
       "id": 147,
       "qid": 3577939327,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -3387,7 +3387,7 @@
     {
       "id": 148,
       "qid": 1160802581,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -3410,7 +3410,7 @@
     {
       "id": 149,
       "qid": 1520493399,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -3433,7 +3433,7 @@
     {
       "id": 150,
       "qid": 1394568147,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -3456,7 +3456,7 @@
     {
       "id": 151,
       "qid": 2773237921,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -3479,7 +3479,7 @@
     {
       "id": 152,
       "qid": 2982775978,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -3502,7 +3502,7 @@
     {
       "id": 153,
       "qid": 1968992118,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -3525,7 +3525,7 @@
     {
       "id": 154,
       "qid": 1211407327,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -3548,7 +3548,7 @@
     {
       "id": 155,
       "qid": 3799618530,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -3571,7 +3571,7 @@
     {
       "id": 156,
       "qid": 4171436685,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -3594,7 +3594,7 @@
     {
       "id": 157,
       "qid": 1959687912,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -3617,7 +3617,7 @@
     {
       "id": 158,
       "qid": 3886576497,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -3640,7 +3640,7 @@
     {
       "id": 159,
       "qid": 3705252065,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -3663,7 +3663,7 @@
     {
       "id": 160,
       "qid": 3856696115,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -3686,7 +3686,7 @@
     {
       "id": 161,
       "qid": 2594046699,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -3709,7 +3709,7 @@
     {
       "id": 162,
       "qid": 4132462706,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -3732,7 +3732,7 @@
     {
       "id": 163,
       "qid": 2777324022,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -3755,7 +3755,7 @@
     {
       "id": 164,
       "qid": 3876173034,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -3778,7 +3778,7 @@
     {
       "id": 165,
       "qid": 4076117459,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -3801,7 +3801,7 @@
     {
       "id": 166,
       "qid": 2540148014,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -3824,7 +3824,7 @@
     {
       "id": 167,
       "qid": 617907600,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -3847,7 +3847,7 @@
     {
       "id": 168,
       "qid": 219682198,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -3870,7 +3870,7 @@
     {
       "id": 169,
       "qid": 1006899258,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -3893,7 +3893,7 @@
     {
       "id": 170,
       "qid": 3330563483,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -3916,7 +3916,7 @@
     {
       "id": 171,
       "qid": 3578382314,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -3939,7 +3939,7 @@
     {
       "id": 172,
       "qid": 656855459,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -3962,7 +3962,7 @@
     {
       "id": 173,
       "qid": 3605872548,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -3985,7 +3985,7 @@
     {
       "id": 174,
       "qid": 91231897,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -4008,7 +4008,7 @@
     {
       "id": 175,
       "qid": 2912056304,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -4031,7 +4031,7 @@
     {
       "id": 176,
       "qid": 4261260365,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -4054,7 +4054,7 @@
     {
       "id": 177,
       "qid": 517119278,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -4077,7 +4077,7 @@
     {
       "id": 178,
       "qid": 1391063875,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -4100,7 +4100,7 @@
     {
       "id": 179,
       "qid": 2825912813,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -4123,7 +4123,7 @@
     {
       "id": 180,
       "qid": 471804074,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -4146,7 +4146,7 @@
     {
       "id": 181,
       "qid": 190540084,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -4169,7 +4169,7 @@
     {
       "id": 182,
       "qid": 3160480592,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -4192,7 +4192,7 @@
     {
       "id": 183,
       "qid": 2343898164,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -4215,7 +4215,7 @@
     {
       "id": 184,
       "qid": 994153443,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -4238,7 +4238,7 @@
     {
       "id": 185,
       "qid": 2445235754,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -4261,7 +4261,7 @@
     {
       "id": 186,
       "qid": 3851113184,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -4284,7 +4284,7 @@
     {
       "id": 187,
       "qid": 1702932354,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -4307,7 +4307,7 @@
     {
       "id": 188,
       "qid": 3928644856,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -4330,7 +4330,7 @@
     {
       "id": 189,
       "qid": 3078886000,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -4353,7 +4353,7 @@
     {
       "id": 190,
       "qid": 2877525133,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -4376,7 +4376,7 @@
     {
       "id": 191,
       "qid": 4014840111,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -4399,7 +4399,7 @@
     {
       "id": 192,
       "qid": 480362919,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -4422,7 +4422,7 @@
     {
       "id": 193,
       "qid": 3847013815,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -4445,7 +4445,7 @@
     {
       "id": 194,
       "qid": 426726910,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -4468,7 +4468,7 @@
     {
       "id": 195,
       "qid": 3030038265,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -4491,7 +4491,7 @@
     {
       "id": 196,
       "qid": 2499331453,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -4514,7 +4514,7 @@
     {
       "id": 197,
       "qid": 4184934383,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -4537,7 +4537,7 @@
     {
       "id": 198,
       "qid": 1874793027,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -4560,7 +4560,7 @@
     {
       "id": 199,
       "qid": 4201773547,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
@@ -4583,7 +4583,7 @@
     {
       "id": 200,
       "qid": 2954830301,
-      "main_cat_id": 1,
+      "main_cat_id": 4,
       "main_cat_name": "Higher Secondary",
       "sub_cat_id": "120",
       "sub_cat_name": "Chemistry",
