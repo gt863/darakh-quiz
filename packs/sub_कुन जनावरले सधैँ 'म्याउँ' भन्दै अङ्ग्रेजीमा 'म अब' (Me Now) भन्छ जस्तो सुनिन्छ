@@ -1,0 +1,30 @@
+{
+  "sub_cat_id": "कुन जनावरले सधैँ 'म्याउँ' भन्दै अङ्ग्रेजीमा 'म अब' (Me Now) भन्छ जस्तो सुनिन्छ?",
+  "data_version": 1796524867972,
+  "total_questions": 1,
+  "questions": [
+    {
+      "id": 22,
+      "qid": 760748531,
+      "main_cat_id": "[MAIN_CAT_ID]",
+      "main_cat_name": "[SUB_CAT_ID]",
+      "sub_cat_id": "कुन जनावरले सधैँ 'म्याउँ' भन्दै अङ्ग्रेजीमा 'म अब' (Me Now) भन्छ जस्तो सुनिन्छ?",
+      "sub_cat_name": "कुकुर",
+      "level": "बिरालो",
+      "question": "बाख्रा",
+      "options": [
+        "गाई",
+        "2",
+        "बिरालोको 'म्याउँ' आवाज अङ्ग्रेजीको 'Me now' जस्तो सुनिन्छ।",
+        "Medium"
+      ],
+      "option_a": "गाई",
+      "option_b": "2",
+      "option_c": "बिरालोको 'म्याउँ' आवाज अङ्ग्रेजीको 'Me now' जस्तो सुनिन्छ।",
+      "option_d": "Medium",
+      "answer_index": 0,
+      "explanation": "",
+      "is_pro": false
+    }
+  ]
+}
