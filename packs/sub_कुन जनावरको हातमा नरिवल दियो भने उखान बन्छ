@@ -1,0 +1,30 @@
+{
+  "sub_cat_id": "कुन जनावरको हातमा नरिवल दियो भने उखान बन्छ?",
+  "data_version": 1796524867972,
+  "total_questions": 1,
+  "questions": [
+    {
+      "id": 30,
+      "qid": 2503889202,
+      "main_cat_id": "[MAIN_CAT_ID]",
+      "main_cat_name": "[SUB_CAT_ID]",
+      "sub_cat_id": "कुन जनावरको हातमा नरिवल दियो भने उखान बन्छ?",
+      "sub_cat_name": "भालु",
+      "level": "बाँदर",
+      "question": "बँदेल",
+      "options": [
+        "मृग",
+        "2",
+        "बाँदरको हातमा नरिवल' नेपालीको चर्चित उखान हो।",
+        "Easy"
+      ],
+      "option_a": "मृग",
+      "option_b": "2",
+      "option_c": "बाँदरको हातमा नरिवल' नेपालीको चर्चित उखान हो।",
+      "option_d": "Easy",
+      "answer_index": 0,
+      "explanation": "",
+      "is_pro": false
+    }
+  ]
+}
