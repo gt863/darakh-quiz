@@ -1,0 +1,30 @@
+{
+  "sub_cat_id": "कुन चराको नाममा 'ज' थप्दा लेख्ने सामान बन्छ?",
+  "data_version": 1796524867972,
+  "total_questions": 1,
+  "questions": [
+    {
+      "id": 6,
+      "qid": 2821647596,
+      "main_cat_id": "[MAIN_CAT_ID]",
+      "main_cat_name": "[SUB_CAT_ID]",
+      "sub_cat_id": "कुन चराको नाममा 'ज' थप्दा लेख्ने सामान बन्छ?",
+      "sub_cat_name": "कागज",
+      "level": "चिलज",
+      "question": "सुगाज",
+      "options": [
+        "परेवाज",
+        "1",
+        "काग' चराको नाममा 'ज' थप्दा 'कागज' बन्छ।",
+        "Easy"
+      ],
+      "option_a": "परेवाज",
+      "option_b": "1",
+      "option_c": "काग' चराको नाममा 'ज' थप्दा 'कागज' बन्छ।",
+      "option_d": "Easy",
+      "answer_index": 0,
+      "explanation": "",
+      "is_pro": false
+    }
+  ]
+}
