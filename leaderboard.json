@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-06T19:16:17.676Z",
+  "updated_at": "2026-12-06T20:16:20.092Z",
   "total_users": 4,
   "users": [
     {
@@ -10,7 +10,7 @@
       "coins": 274,
       "is_pro": false,
       "total_score": 330,
-      "last_active": "2026-12-06T18:46:43.764Z",
+      "last_active": "2026-12-06T19:57:06.314Z",
       "status": "🟢 Active"
     },
     {
