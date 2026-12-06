@@ -1,0 +1,30 @@
+{
+  "sub_cat_id": "कुन मान्छेले माटोमा पैसा (बीउ) गाडेर सुन (अन्न) फलाउँछ?",
+  "data_version": 1796524867972,
+  "total_questions": 1,
+  "questions": [
+    {
+      "id": 60,
+      "qid": 2342274185,
+      "main_cat_id": "[MAIN_CAT_ID]",
+      "main_cat_name": "[SUB_CAT_ID]",
+      "sub_cat_id": "कुन मान्छेले माटोमा पैसा (बीउ) गाडेर सुन (अन्न) फलाउँछ?",
+      "sub_cat_name": "व्यापारी",
+      "level": "इन्जिनियर",
+      "question": "बैंकर",
+      "options": [
+        "किसान",
+        "4",
+        "किसानले खेतको माटोमा बीउ रोपेर सुनौलो बाली फलाउँछन्।",
+        "Easy"
+      ],
+      "option_a": "किसान",
+      "option_b": "4",
+      "option_c": "किसानले खेतको माटोमा बीउ रोपेर सुनौलो बाली फलाउँछन्।",
+      "option_d": "Easy",
+      "answer_index": 0,
+      "explanation": "",
+      "is_pro": false
+    }
+  ]
+}
