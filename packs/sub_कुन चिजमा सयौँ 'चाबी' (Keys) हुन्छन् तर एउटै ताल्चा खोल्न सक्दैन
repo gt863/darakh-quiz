@@ -1,0 +1,30 @@
+{
+  "sub_cat_id": "कुन चिजमा सयौँ 'चाबी' (Keys) हुन्छन् तर एउटै ताल्चा खोल्न सक्दैन?",
+  "data_version": 1796524867972,
+  "total_questions": 1,
+  "questions": [
+    {
+      "id": 71,
+      "qid": 2429694049,
+      "main_cat_id": "[MAIN_CAT_ID]",
+      "main_cat_name": "[SUB_CAT_ID]",
+      "sub_cat_id": "कुन चिजमा सयौँ 'चाबी' (Keys) हुन्छन् तर एउटै ताल्चा खोल्न सक्दैन?",
+      "sub_cat_name": "ताल्चा",
+      "level": "पर्स",
+      "question": "किबोर्ड",
+      "options": [
+        "झोला",
+        "3",
+        "कम्प्युटरको किबोर्डमा धेरैवटा 'की' (Keys) हुन्छन् तर तिनले ताल्चा खोल्दैनन्।",
+        "Medium"
+      ],
+      "option_a": "झोला",
+      "option_b": "3",
+      "option_c": "कम्प्युटरको किबोर्डमा धेरैवटा 'की' (Keys) हुन्छन् तर तिनले ताल्चा खोल्दैनन्।",
+      "option_d": "Medium",
+      "answer_index": 0,
+      "explanation": "",
+      "is_pro": false
+    }
+  ]
+}
