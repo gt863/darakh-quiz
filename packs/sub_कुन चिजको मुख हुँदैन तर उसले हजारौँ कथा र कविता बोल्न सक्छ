@@ -1,0 +1,30 @@
+{
+  "sub_cat_id": "कुन चिजको मुख हुँदैन तर उसले हजारौँ कथा र कविता बोल्न सक्छ?",
+  "data_version": 1796524867972,
+  "total_questions": 1,
+  "questions": [
+    {
+      "id": 20,
+      "qid": 4031146729,
+      "main_cat_id": "[MAIN_CAT_ID]",
+      "main_cat_name": "[SUB_CAT_ID]",
+      "sub_cat_id": "कुन चिजको मुख हुँदैन तर उसले हजारौँ कथा र कविता बोल्न सक्छ?",
+      "sub_cat_name": "रेडियो",
+      "level": "टिभी",
+      "question": "किताब",
+      "options": [
+        "कलम",
+        "4",
+        "कलमले नबोलीकनै पानामा हजारौँ कथा र कविता लेखिदिन्छ।",
+        "Easy"
+      ],
+      "option_a": "कलम",
+      "option_b": "4",
+      "option_c": "कलमले नबोलीकनै पानामा हजारौँ कथा र कविता लेखिदिन्छ।",
+      "option_d": "Easy",
+      "answer_index": 0,
+      "explanation": "",
+      "is_pro": false
+    }
+  ]
+}
