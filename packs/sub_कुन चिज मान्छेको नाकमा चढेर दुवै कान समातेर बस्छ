@@ -1,0 +1,30 @@
+{
+  "sub_cat_id": "कुन चिज मान्छेको नाकमा चढेर दुवै कान समातेर बस्छ?",
+  "data_version": 1796524867972,
+  "total_questions": 1,
+  "questions": [
+    {
+      "id": 17,
+      "qid": 4227614706,
+      "main_cat_id": "[MAIN_CAT_ID]",
+      "main_cat_name": "[SUB_CAT_ID]",
+      "sub_cat_id": "कुन चिज मान्छेको नाकमा चढेर दुवै कान समातेर बस्छ?",
+      "sub_cat_name": "लगाम",
+      "level": "चस्मा",
+      "question": "हेलमेट",
+      "options": [
+        "मास्क",
+        "2",
+        "चस्मा नाकमाथि अडिन्छ र त्यसका डन्डीले दुवै कान समाउँछन्।",
+        "Easy"
+      ],
+      "option_a": "मास्क",
+      "option_b": "2",
+      "option_c": "चस्मा नाकमाथि अडिन्छ र त्यसका डन्डीले दुवै कान समाउँछन्।",
+      "option_d": "Easy",
+      "answer_index": 0,
+      "explanation": "",
+      "is_pro": false
+    }
+  ]
+}
