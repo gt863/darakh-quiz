@@ -1,0 +1,30 @@
+{
+  "sub_cat_id": "कुन चिजका तीनवटा पखेटा हुन्छन् तर ऊ कहिल्यै उड्न सक्दैन?",
+  "data_version": 1796524867972,
+  "total_questions": 1,
+  "questions": [
+    {
+      "id": 19,
+      "qid": 2730366378,
+      "main_cat_id": "[MAIN_CAT_ID]",
+      "main_cat_name": "[SUB_CAT_ID]",
+      "sub_cat_id": "कुन चिजका तीनवटा पखेटा हुन्छन् तर ऊ कहिल्यै उड्न सक्दैन?",
+      "sub_cat_name": "चरा",
+      "level": "पुतली",
+      "question": "पङ्खा",
+      "options": [
+        "मौरी",
+        "3",
+        "सिलिङ पङ्खाका तीन पखेटा हुन्छन् तर ऊ एउटै ठाउँमा घुमिरहन्छ।",
+        "Easy"
+      ],
+      "option_a": "मौरी",
+      "option_b": "3",
+      "option_c": "सिलिङ पङ्खाका तीन पखेटा हुन्छन् तर ऊ एउटै ठाउँमा घुमिरहन्छ।",
+      "option_d": "Easy",
+      "answer_index": 0,
+      "explanation": "",
+      "is_pro": false
+    }
+  ]
+}
