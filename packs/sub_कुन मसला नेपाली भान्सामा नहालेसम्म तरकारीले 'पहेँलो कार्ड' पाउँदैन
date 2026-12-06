@@ -1,0 +1,30 @@
+{
+  "sub_cat_id": "कुन मसला नेपाली भान्सामा नहालेसम्म तरकारीले 'पहेँलो कार्ड' पाउँदैन?",
+  "data_version": 1796524867972,
+  "total_questions": 1,
+  "questions": [
+    {
+      "id": 86,
+      "qid": 3004173001,
+      "main_cat_id": "[MAIN_CAT_ID]",
+      "main_cat_name": "[SUB_CAT_ID]",
+      "sub_cat_id": "कुन मसला नेपाली भान्सामा नहालेसम्म तरकारीले 'पहेँलो कार्ड' पाउँदैन?",
+      "sub_cat_name": "नुन",
+      "level": "बेसार",
+      "question": "धनियाँ",
+      "options": [
+        "मरिच",
+        "2",
+        "बेसारले तरकारीलाई पहेँलो रङ र स्वाद दिन्छ।",
+        "Easy"
+      ],
+      "option_a": "मरिच",
+      "option_b": "2",
+      "option_c": "बेसारले तरकारीलाई पहेँलो रङ र स्वाद दिन्छ।",
+      "option_d": "Easy",
+      "answer_index": 0,
+      "explanation": "",
+      "is_pro": false
+    }
+  ]
+}
